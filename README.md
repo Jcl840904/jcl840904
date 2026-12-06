@@ -1,16 +1,13 @@
-## Hi there 👋
+# Jcl840904
 
-<!--
-**Jcl840904/jcl840904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+个人仓库，用于存放研究资料、数据与代码。
 
-Here are some ideas to get you started:
+## 目录规划
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `data/` — 数据与素材
+- `code/` — 分析与绘图脚本
+- `docs/` — 文档与写作草稿
+
+## 说明
+
+本仓库内容随研究进展更新，各部分按需扩充。
